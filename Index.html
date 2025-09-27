@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Storefront</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+    <link rel="stylesheet" href="Index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="Navigation">
+      <div class="nav-items">
+        <img src="./Assets/Images/Group 12.png" class="logo" />
+        
+        <div class="cart-dropdown-container" id="cart-dropdown-container" onclick="toggleCartModal(event)">
+            <span class="material-symbols-outlined cart-icon"> garden_cart </span>
+            <div class="cart-count">1</div>
+
+            <div class="cart-modal" id="cart-modal">
+                <div class="modal-item">
+                    <span class="close-icon" onclick="event.stopPropagation(); closeCartModal();">&times;</span>
+                    <div class="modal-text-group">
+                        <span class="modal-title">Samurai King Resting</span>
+                        <span class="modal-price">$10000.00</span>
+                    </div>
+                    <img src="./Assets/Images/2e67fa6413284b98f11a3a99b332e1a5e5f7ac6a.jpg" alt="Samurai King Resting" class="modal-item-image" />
+                </div>
+                <button class="clear-button">CLEAR</button>
+            </div>
+        </div>
+      </div>
+      <hr class="border" />
+    </div>
+
+    <div class="hero-section">
+      
+      <div class="hero-text hero-text-desktop">
+        <h2>Sumurai King Resting</h2>
+        <button class="shop-now">ADD TO CART</button>
+      </div>
+      
+      <div class="image-container">
+        <img
+          src="./Assets/Images/d5780646bea3c9f2aa2b94f1724c9124e6c9956e.jpg"
+          alt="A dog on a leash"
+        />
+        <div class="text-overlay">Photo of the day</div>
+      </div>
+      
+      <div class="cta-mobile-position">
+        <button class="shop-now">ADD TO CART</button>
+      </div>
+      
+    </div>
+
+    <div>
+    
+      
+      <div class="hero-section-2">
+        <div class="description">
+          <h3 class="description-title">About the Samurai King Resting</h3>
+          <h3 class="description-subtitle">Pets</h3>
+          <h4 class="description-details">
+            So how did the classical Latin become so incoherent? According to
+            McClintock, a 15th century typesetter likely scrambled part of
+            Cicero's De Finibus in order to provide placeholder text to mockup
+            various fonts for a type specimen book.So how did the classical
+            Latin become so incoherent? According to McClintock, a 15th century
+            typesetter likely scrambled part of Cicero's De Finibus in order to
+            provide placeholder text to mockup various fonts for a type specimen
+            book.So how did the classical Latin become so incoherent? According
+            to McClintock.
+          </h4>
+        </div>
+
+        <div class="additional-info">
+          <h3 class="additional-info-title">People also buy</h3>
+          <div class="additional-info-images">
+            <img
+              src="./Assets/Images/Rectangle 10.1.png"
+              alt="A dog on a leash"
+            />
+            <img
+              src="./Assets/Images/Rectangle 10.2.png"
+              alt="A dog on a leash"
+            />
+            <img
+              src="./Assets/Images/Rectangle 10.png"
+              alt="A dog on a leash"
+            />
+          </div>
+          <div>
+            <h4 class="additional-info-title">Details</h4>
+            <h4 class="additional-info-meta">Size: 1020 x 1020 pixel</h4>
+            <h4 class="additional-info-meta">Size: 15 mb</h4>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border" />
+    </div>
+
+    <div class="products-grid-section">
+      <div class="products-grid-header">
+        <h2>Photography/<span> Premium Photos</span></h2>
+        
+        <div class="sort-by">
+          <div class="sort-options" id="sort-by-option">
+            <span class="material-symbols-outlined"> swap_vert </span>
+            <h4>Sort by</h4>
+          </div>
+          <div class="sort-options" id="price-option">
+            <span class="material-symbols-outlined"> keyboard_arrow_down </span>
+            <h4>Price</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="Category-and-Products">
+        <div class="category-price-section">
+          <div class="Category-section">
+            <h4>Category</h4>
+            <div class="category-options">
+              <div class="category-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>People</h5>
+              </div>
+              <div class="category-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>Premium</h5>
+              </div>
+              <div class="category-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>Pets</h5>
+              </div>
+              <div class="category-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>Food</h5>
+              </div>
+              <div class="category-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>Landmarks</h5>
+              </div>
+              <div class="category-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>Cities</h5>
+              </div>
+              <div class="category-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>Nature</h5>
+              </div>
+              <hr class="border" />
+            </div>
+          </div>
+
+          <div class="Pricing-section">
+            <h4>Price Range</h4>
+            <div class="price-options">
+              <div class="price-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>Lower than $20</h5>
+              </div>
+              <div class="price-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>$20 - $100</h5>
+              </div>
+              <div class="price-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>$100 - $200</h5>
+              </div>
+              <div class="price-items">
+                <span class="material-symbols-outlined">
+                  check_box_outline_blank
+                </span>
+                <h5>More than $200</h5>
+              </div>
+              <hr class="border" />
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="product-image-container">
+              <img
+                src="./Assets/Images/2e67fa6413284b98f11a3a99b332e1a5e5f7ac6a.jpg"
+                alt="A dog on a leash"
+                class="product-image"
+              />
+              <div class="best-seller-badge">Best Seller</div>
+              <button class="add-to-cart-overlay">ADD TO CART</button>
+            </div>
+            <h5 class="product-category">People</h5>
+            <h4 class="product-title">Red Bench</h4>
+            <div class="product-price-cart">
+              <h4 class="product-price">$3.89</h4>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image-container">
+              <img
+                src="./Assets/Images/2e67fa6413284b98f11a3a99b332e1a5e5f7ac6a.jpg"
+                alt="A dog on a leash"
+                class="product-image"
+              />
+              <button class="add-to-cart-overlay">ADD TO CART</button>
+            </div>
+            <h5 class="product-category">People</h5>
+            <h4 class="product-title">Red Bench</h4>
+            <div class="product-price-cart">
+              <h4 class="product-price">$3.89</h4>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image-container">
+              <img
+                src="./Assets/Images/2e67fa6413284b98f11a3a99b332e1a5e5f7ac6a.jpg"
+                alt="A dog on a leash"
+                class="product-image"
+              />
+              <button class="add-to-cart-overlay">ADD TO CART</button>
+            </div>
+            <h5 class="product-category">People</h5>
+            <h4 class="product-title">Red Bench</h4>
+            <div class="product-price-cart">
+              <h4 class="product-price">$3.89</h4>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="product-image-container">
+              <img
+                src="./Assets/Images/2e67fa6413284b98f11a3a99b332e1a5e5f7ac6a.jpg"
+                alt="A dog on a leash"
+                class="product-image"
+              />
+              <button class="add-to-cart-overlay">ADD TO CART</button>
+            </div>
+            <h5 class="product-category">People</h5>
+            <h4 class="product-title">Red Bench</h4>
+            <div class="product-price-cart">
+              <h4 class="product-price">$3.89</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="pagination-container">
+        <div class="pagination">
+            <span class="arrow-icon"> &lt; </span>
+            <span class="page-number active"> 1 </span>
+            <span class="page-number dim"> 2 </span>
+            <span class="page-number bold"> 3 </span>
+            <span class="page-number dim"> 4 </span>
+            <span class="arrow-icon"> &gt; </span>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
